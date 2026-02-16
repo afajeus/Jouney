@@ -1,1 +1,1 @@
-Preparando el terreno para Cafecito Mini-Jam
+Punto de partida para el Godot Wild Jam 90
